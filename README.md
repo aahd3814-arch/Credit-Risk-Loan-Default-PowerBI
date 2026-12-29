@@ -3,7 +3,7 @@
 An end-to-end FinTech & credit risk analytics project built with **Python**, **MySQL**, and **Power BI Desktop**, featuring a warm high-contrast cream/espresso theme (`#F6F1E9` canvas, `#3E2723` headers, `#FFFDF9` KPI cards) and an interactive **What-If Loss Shock** simulator.
 
 ## Dashboard Preview
-(images/dashboard_overview.png)
+![Dashboard Overview](dashboard_overview.png)
 
 ## Dataset & Pipeline
 - **Source:** Kaggle Credit Risk Dataset (`credit_risk_dataset.csv` — **32,408** cleaned records, **18** columns, **21.87%** baseline default rate).
